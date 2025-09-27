@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambio de billetes</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <section id="ClienteForm">
+    <h3>Datos del Cliente</h3>
+    <input type="text" id="ClienteForm_inNombre" placeholder="Nombre"></input>
+    <input type="text" id="ClienteForm_inBillete" placeholder="Billetes"></input>
+    <input type="text" id="ClienteForm_inCambioDe50" placeholder="Cambio de 50"></input>
+    <input type="text" id="ClienteForm_inCambioDe20" placeholder="Cambio de 20"></input>
+    <input type="text" id="ClienteForm_inCambioDe10" placeholder="Cambio de 10"></input>
+    <button id="ClienteForm_btProcesar">Procesar</button>
+  </section>
+  <section id="mainForm">
+    <h3>Informacion Cliente y Casa de cambio</h3>
+    <div id="mainForm_salida"></div>
+  </section>
+  <script type="module">
+    import Cl_principal from "./dist/principal.js";
+    new Cl_principal()
+  </script>
+</body>
+</html>
